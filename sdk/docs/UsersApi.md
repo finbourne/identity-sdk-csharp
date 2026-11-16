@@ -90,7 +90,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the CreateUserWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -205,7 +204,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the DeleteUserWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -317,7 +315,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ExpirePasswordWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -431,7 +428,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the FindUsersByIdWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -546,7 +542,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetUserWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -661,7 +656,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetUserFromLoginWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -774,7 +768,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetUserSchemaWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -882,7 +875,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListRunnableUsersWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -991,7 +983,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListUsersWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -1104,7 +1095,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ResetFactorsWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -1214,7 +1204,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ResetPasswordWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -1324,7 +1313,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the SendActivationEmailWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -1434,7 +1422,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UnlockUserWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -1544,7 +1531,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UnsuspendUserWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -1656,7 +1642,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UpdateUserWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -1771,7 +1756,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UpdateUserSchemaWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

@@ -81,7 +81,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetAuthenticationInformationWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -190,7 +189,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetPasswordPolicyWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -303,7 +301,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetSessionPolicyWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -413,7 +410,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetSupportAccessHistoryWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -527,7 +523,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetSupportRolesWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -636,7 +631,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GrantSupportAccessWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -749,7 +743,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the InvalidateSupportAccessWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -859,7 +852,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UpdatePasswordPolicyWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -974,7 +966,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UpdateSessionPolicyWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

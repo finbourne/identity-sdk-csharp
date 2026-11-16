@@ -82,7 +82,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the AddUserToRoleWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -195,7 +194,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the CreateRoleWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -309,7 +307,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the DeleteRoleWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -420,7 +417,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetRoleWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -536,7 +532,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetRoleByCodeWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -651,7 +646,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListRolesWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -760,7 +754,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListUsersInRoleWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -874,7 +867,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the RemoveUserFromRoleWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -988,7 +980,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UpdateRoleWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

@@ -80,7 +80,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the CreateMcpToolWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -197,7 +196,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the DeleteMcpToolWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -311,7 +309,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetMcpToolWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -426,7 +423,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListMcpToolsWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -537,7 +533,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UpdateMcpToolWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

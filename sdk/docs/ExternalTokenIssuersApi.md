@@ -78,7 +78,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the CreateExternalTokenIssuerWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -191,7 +190,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the DeleteExternalTokenIssuerWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -302,7 +300,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetExternalTokenIssuerWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -415,7 +412,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListExternalTokenIssuersWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -525,7 +521,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UpdateExternalTokenIssuerWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

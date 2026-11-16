@@ -76,7 +76,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the AddScimWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -189,7 +188,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the RemoveScimWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

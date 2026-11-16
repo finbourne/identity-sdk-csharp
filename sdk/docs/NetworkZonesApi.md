@@ -78,7 +78,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the CreateNetworkZoneWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -191,7 +190,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the DeleteNetworkZoneWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -302,7 +300,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetNetworkZoneWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -415,7 +412,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListNetworkZonesWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -525,7 +521,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the UpdateNetworkZoneWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

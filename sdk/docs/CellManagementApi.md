@@ -82,7 +82,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the AcceptCellAttachmentWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -191,7 +190,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the DetachParentCellWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -304,7 +302,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetCellParentStatusWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -412,7 +409,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the RefuseCellAttachmentWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -520,7 +516,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the RemovePrimaryDomainWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -629,7 +624,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the RotateAttachingKeyWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -742,7 +736,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the RotateDomainKeysWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -851,7 +844,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the SetAttachingKeyWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -965,7 +957,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the SetParentCellWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -1078,7 +1069,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the SetPrimaryDomainWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

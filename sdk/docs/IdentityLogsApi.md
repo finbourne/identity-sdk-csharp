@@ -81,7 +81,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListLogsWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -205,7 +204,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListUserLogsWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

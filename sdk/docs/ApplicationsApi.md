@@ -78,7 +78,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the CreateApplicationWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -191,7 +190,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the DeleteApplicationWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -303,7 +301,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetApplicationWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -418,7 +415,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListApplicationsWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -527,7 +523,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the RotateApplicationSecretsWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

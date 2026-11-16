@@ -74,7 +74,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the GetUserInfoWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -183,7 +182,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the SetPasswordWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 

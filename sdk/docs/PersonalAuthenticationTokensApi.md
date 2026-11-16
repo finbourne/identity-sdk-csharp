@@ -76,7 +76,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the CreateApiKeyWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -190,7 +189,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the DeleteApiKeyWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
@@ -303,7 +301,6 @@ namespace Examples
     }
 }
 ```
-
 #### Using the ListOwnApiKeysWithHttpInfo variant
 This returns an ApiResponse object which contains the response data, status code and headers.
 
